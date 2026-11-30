@@ -221,3 +221,7 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+# private raw data, never commit
+data/raw/
+.DS_Store
