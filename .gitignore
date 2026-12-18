@@ -225,3 +225,7 @@ __marimo__/
 # private raw data, never commit
 data/raw/
 .DS_Store
+
+# R session files
+.Rhistory
+.RData
