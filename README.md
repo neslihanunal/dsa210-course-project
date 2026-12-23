@@ -72,14 +72,16 @@ All data belongs to me and was exported from my own accounts.
 
 | Source | How it was collected | Period | Size |
 |---|---|---|---|
-| ChatGPT | Official data export | Mar 2024 → Dec 2026 (daily use from Oct 2024) | 2,299 conversations, 18,975 of my messages |
-| Claude | Official data export | Mar 2026 → Nov 2026 | 126 conversations, 1,468 of my messages |
+| ChatGPT | Official data export | Mar 2024 → Dec 2026 (daily use from Oct 2024) | 2,299 conversations, 19,100 of my messages |
+| Claude | Official data export | Mar 2026 → Nov 2026 | 126 conversations, 1,457 of my messages |
 | WhatsApp | Chat export from iPhone, one file per chat | Oct 2023 → Nov 2026 | 104 chats, about 75,000 of my messages |
 | iPhone Photos | Metadata only, exported with `osxphotos` | Jan 2025 → Nov 2026 | about 8,000 items |
 | YouTube | Google Takeout watch history | Nov 2022 → Dec 2026 | about 115,000 items |
 | Bank statement | Card transactions exported from internet banking | Nov 2024 → Nov 2026 | about 1,700 payments (after removing transfers and fees) |
 | Café app | 50 screenshots of account history, transcribed to CSV | Mar 2026 → Nov 2026 | 130 purchases |
 | Life events | Written by me from my calendar | Whole period | Small table |
+
+I count every message I sent to an AI tool, including messages that only contain a file or an image. Claude's export also stores automatic tool results as my messages; I removed those because I did not type them.
 
 **Instinct** is an AI chatbot that I talk to inside WhatsApp (30 Oct → 30 Nov 2026, 158 of my messages). Its chat comes from the WhatsApp export, but I count it as AI usage, not as talking to a person.
 
