@@ -75,7 +75,7 @@ All data belongs to me and was exported from my own accounts.
 | ChatGPT | Official data export | Mar 2024 → Dec 2026 (daily use from Oct 2024) | 2,299 conversations, 19,100 of my messages |
 | Claude | Official data export | Mar 2026 → Nov 2026 | 126 conversations, 1,457 of my messages |
 | WhatsApp | Chat export from iPhone, one file per chat | Oct 2023 → Nov 2026 | 104 chats, about 75,000 of my messages |
-| iPhone Photos | Metadata only, exported with `osxphotos` | Jan 2025 → Nov 2026 | about 8,000 items |
+| iPhone Photos | Metadata only, exported with `osxphotos` | Jan 2025 → Nov 2026 | about 8,000 items, of which 3,755 photos and 520 videos taken by me |
 | YouTube | Google Takeout watch history | Nov 2022 → Dec 2026 | about 115,000 items |
 | Bank statement | Card transactions exported from internet banking | Nov 2024 → Nov 2026 | about 1,700 payments (after removing transfers and fees) |
 | Café app | 50 screenshots of account history, transcribed to CSV | Mar 2026 → Nov 2026 | 130 purchases |
@@ -137,6 +137,7 @@ Only messages **I sent** are counted, because I do not control how much other pe
 ### 4.5 Data quality and validation
 
 - **Café data:** the app has no export option, so I took 50 screenshots and transcribed them into a CSV with ChatGPT. I validated the result in two ways. All 60 top-ups paid from my own bank account match my bank statement by time and amount (other top-ups were paid with other people's cards and cannot be checked this way). A random sample of 10 purchases and 3 complete screenshots were also compared with the original images, and all of them matched.
+- **Photos:** not everything in my Photos library was taken by me. I removed 1,175 items from shared albums (they belong to friends) and about 750 saved images without camera information (for example pictures saved from WhatsApp). Screenshots are kept as a separate type.
 - **AI timeline:** my bank statement shows the first Claude subscription payment on 29 March 2026, the same day my Claude chat history begins. This independently confirms when I started using Claude.
 - **Missing data:** days without data because a service was not recording (for example, YouTube history was off from 24 Aug to 8 Sep 2026) are treated as missing, not as zero.
 - **Time zones:** all timestamps are converted to Turkey time (UTC+3) before counting per day.
