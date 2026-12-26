@@ -5,7 +5,7 @@
 DSA210 Introduction to Data Science · Sabancı University · Fall 2026-27
 Neslihan Ünal
 
-> Status: data collection is complete. Data processing and analysis are in progress. Sections marked *(in progress)* will be filled in as results come in.
+> Status: data collection, data processing and exploratory analysis are complete (`notebooks/01_eda.ipynb`). Hypothesis tests and models are in progress. Sections marked *(in progress)* will be filled in as results come in.
 
 ---
 
@@ -32,17 +32,13 @@ I have used AI chatbots almost every day for about two years. In this project I 
 
 ## 2. Introduction and Motivation
 
-Over the past two years, my most consistent relationship has been with a chatbot. It answers at three in the morning, never leaves me on read and has never once said "we need to talk." And I am not the only one. Since ChatGPT came out, I have watched AI slowly become the tutor, the personal trainer, the dietitian and even the therapist of the people around me, and a few of my friends have started calling it a friend.
+Over the past two years, my most consistent relationship has been with a chatbot. It answers at three in the morning, never leaves me on read and has never once said "we need to talk." And I am not the only one. Around me, AI has become a tutor, a personal trainer, a therapist and, for some, even a friend. The more I heard people talk about it this way, the more one question stayed with me: is it possible that AI is quietly taking over our relationships too?
 
-At first, this did not surprise me. AI was already finding its way into education, health and work, so it seemed natural that it would find its way into our daily lives as well. But the more I heard people around me talk about AI as their tutor, their trainer or their therapist, the more one question stayed with me: is it possible that AI is quietly taking over our relationships too? And if it is, would I even notice it in my own life?
+The headlines suggest it is. A widely shared Harvard Business Review analysis named "therapy and companionship" the top use of generative AI in 2025 (Zao-Sanders, 2025a). However, that ranking was built from Reddit posts (Zao-Sanders, 2025b), and a study of 1.5 million real ChatGPT conversations found a much calmer picture, with practical help, information and writing making up nearly 80% of use (Chatterji et al., 2025). On Reddit, AI is everyone's therapist; in the data, it is mostly everyone's assistant.
 
-The headlines would suggest that the answer is yes. A widely shared Harvard Business Review analysis named "therapy and companionship" the top use of generative AI in 2025 (Zao-Sanders, 2025a), and a national survey found that 72% of U.S. teenagers had already tried an AI companion (Common Sense Media, 2025). However, the HBR ranking was built from Reddit posts (Zao-Sanders, 2025b), and when researchers looked at 1.5 million real ChatGPT conversations instead, they found a much calmer picture: practical help, information and writing made up nearly 80% of use, while personal self-expression was only a small share (Chatterji et al., 2025). In other words, on Reddit AI is everyone's therapist, but in the data it is mostly everyone's assistant.
+The fear itself is not new. In the late 1990s, researchers found that families who used the internet more talked less to each other, and called it the "Internet Paradox" (Kraut et al., 1998). A few years later, the effect had largely disappeared (Kraut et al., 2002). Today AI is the new suspect: heavier daily chatbot users report more loneliness and less socialising (Fang et al., 2025; Phang et al., 2025), but it is still unclear whether AI makes people lonelier or lonely people simply turn to AI.
 
-This gap between what we fear and what we measure is not new. In the late 1990s, a Carnegie Mellon study found that families who used the internet more ended up talking less to each other, even though they mostly used it to communicate. The researchers called this the "Internet Paradox" (Kraut et al., 1998). The study was heavily debated, and when the same researchers returned a few years later, the effect had largely disappeared (Kraut et al., 2002). The internet, it turned out, was less of a home-wrecker and more of a new roommate that everyone needed time to get used to.
-
-Today, AI has taken the internet's place as the main suspect. In a four-week study by the MIT Media Lab and OpenAI, the participants who chose to use a chatbot more each day also reported more loneliness and less socialising (Fang et al., 2025; Phang et al., 2025). Yet these findings are still early preprints, and they come with a classic chicken-and-egg problem: AI might make people lonelier, or lonely people might simply be more likely to turn to a chatbot.
-
-Most of this research relies on surveys and a few weeks of observation, so it mainly captures what people *say* they do. As someone who talks to AI every day, I realised I had the chance to look at what I actually *do* instead. Every message I sent to ChatGPT and Claude, every text to a friend, a groupmate or a family member, every photo I took and every coffee I bought has left a timestamp behind, adding up to two years of digital receipts. This project goes through those receipts to find out whether, in my own life, AI has really been replacing the people around me.
+Most of this research relies on surveys and a few weeks of observation, so it captures what people *say* they do. As someone who talks to AI every day, I could look at what I actually *do*. Every message I sent to an AI or to a friend, every photo I took and every coffee I bought left a timestamp behind, adding up to two years of digital receipts. This project goes through them to find out whether AI has really been replacing the people around me.
 
 Talk is cheap. Data, as it turns out, is not.
 
@@ -219,7 +215,6 @@ In line with Sabancı University's guidelines on generative AI:
 ## 12. References
 
 - Chatterji, A., Cunningham, T., Deming, D. J., Hitzig, Z., Ong, C., Shan, C. Y., & Wadman, K. (2025). *How people use ChatGPT* (NBER Working Paper No. 34255). National Bureau of Economic Research. https://doi.org/10.3386/w34255
-- Common Sense Media. (2025). *Talk, trust, and trade-offs: How and why teens use AI companions*. https://www.commonsensemedia.org/research/talk-trust-and-trade-offs-how-and-why-teens-use-ai-companions
 - Fang, C. M., Liu, A. R., Danry, V., Lee, E., Chan, S. W. T., Pataranutaporn, P., Maes, P., Phang, J., Lampe, M., Ahmad, L., & Agarwal, S. (2025). *How AI and human behaviors shape psychosocial effects of extended chatbot use: A longitudinal randomized controlled study* [Preprint]. arXiv. https://doi.org/10.48550/arXiv.2503.17473
 - Kraut, R., Patterson, M., Lundmark, V., Kiesler, S., Mukopadhyay, T., & Scherlis, W. (1998). Internet paradox: A social technology that reduces social involvement and psychological well-being? *American Psychologist, 53*(9), 1017–1031. https://doi.org/10.1037/0003-066X.53.9.1017
 - Kraut, R., Kiesler, S., Boneva, B., Cummings, J., Helgeson, V., & Crawford, A. (2002). Internet paradox revisited. *Journal of Social Issues, 58*(1), 49–74. https://doi.org/10.1111/1540-4560.00248
