@@ -28,7 +28,7 @@ Neslihan Ünal
 
 ## 1. Abstract
 
-I have used AI chatbots almost every day for about two years. In this project I use my own digital traces to study whether my AI usage goes together with less human interaction. I combine seven personal data sources (ChatGPT, Claude, WhatsApp, iPhone Photos metadata, YouTube history, my bank statement and a café app) into one daily dataset covering October 2024 to November 2026. I separate my WhatsApp chats into social and task related conversations, because project work increases both my AI usage and my messaging with groupmates. I use exploratory data analysis, hypothesis testing, regression and clustering to answer the question. *(Main findings: in progress.)*
+I have used AI chatbots almost every day for about two years. In this project I use my own digital traces to study whether my AI usage goes together with less human interaction. I combine seven personal data sources (ChatGPT, Claude, WhatsApp, iPhone Photos metadata, YouTube history, my bank statement and a café app) into one daily dataset covering December 2024 to November 2026. I separate my WhatsApp chats into social and task related conversations, because project work increases both my AI usage and my messaging with groupmates. I use exploratory data analysis, hypothesis testing, regression and clustering to answer the question. *(Main findings: in progress.)*
 
 ## 2. Introduction and Motivation
 
@@ -79,7 +79,7 @@ All data belongs to me and was exported from my own accounts.
 | YouTube | Google Takeout watch history | Nov 2022 → Dec 2026 | about 115,000 items |
 | Bank statement | Card transactions exported from internet banking | Nov 2024 → Nov 2026 | about 1,700 payments (after removing transfers and fees) |
 | Café app | 50 screenshots of account history, transcribed to CSV | Mar 2026 → Nov 2026 | 130 purchases |
-| Life events | Written by me from my calendar | Whole period | Small table |
+| Life events | Sabancı's official academic calendar, my course syllabi and my own records | Whole period | 24 events in `data/life_events.csv` |
 
 I count every message I sent to an AI tool, including messages that only contain a file or an image. Claude's export also stores automatic tool results as my messages; I removed those because I did not type them.
 
@@ -87,17 +87,17 @@ I count every message I sent to an AI tool, including messages that only contain
 
 ### 4.2 Daily dataset (features)
 
-Every source is turned into columns of one table with **one row per day** (Turkey time). The main analysis window is **October 2024 → November 2026**.
+Every source is turned into columns of one table with **one row per day** (Turkey time). The analysis window is **1 December 2024 → 30 November 2026 (730 days)**. It starts when my bank statement starts, so AI, WhatsApp, bank and YouTube data exist for every day in it.
 
 | Role | Feature | Source |
 |---|---|---|
-| **AI usage** (main explanatory variable) | `ai_msgs`, `chatgpt_msgs`, `claude_msgs`, `ai_night_msgs` | ChatGPT, Claude, Instinct |
+| **AI usage** (main explanatory variable) | `ai_msgs`, `chatgpt_msgs`, `claude_msgs`, `ai_instinct_msgs`, `ai_night_msgs` | ChatGPT, Claude, Instinct |
 | **Social interaction** (outcome) | `wa_social_msgs`, `wa_family_msgs`, `wa_people_texted` | WhatsApp |
 | **Task interaction** (outcome) | `wa_task_msgs`, `wa_club_msgs` | WhatsApp |
 | **Real-life activity** (outcome) | `bank_out_purchases`, `cafe_day`, `campus_day`, `camera_photos`, `selfies` | Bank statement, café app, Photos |
 | **Staying in** (outcome) | `bank_delivery_online` | Bank statement |
 | **Screen time** (control) | `youtube_videos`, `youtube_music`, `screenshots` | YouTube, Photos |
-| **Context** (control) | `weekday`, `semester`, `exam_week`, `vacation`, `internship`, `life_change` | Calendar, life events |
+| **Context** (control) | `weekday`, `is_weekend`, `semester`, `finals`, `midterm`, `break`, `internship`, `club_role`, `life_change`, `incomplete_data` | Calendar, life events |
 
 AI usage is the **sum of ChatGPT, Claude and Instinct**. My ChatGPT usage drops in 2026 at the same time as I start using Claude, so using only one tool would make it look like I stopped using AI when I actually switched tools.
 
@@ -172,7 +172,7 @@ This repository is public, so it contains no raw personal data.
 
 - **N = 1 and observational data:** the results describe my own behaviour and show associations, not causal effects.
 - **Deleted chats:** I sometimes delete WhatsApp chats, so older history is incomplete. For this reason the analysis focuses on day-to-day variation rather than long-term trends.
-- **Deleted personal data:** after a major personal life change in spring 2026, I deleted part of my messages and photos from 2024 to 2026. This period is therefore incomplete. I include the life change as a control variable and repeat the main results without the affected chat.
+- **Deleted personal data:** after major personal life changes, I deleted part of my messages and photos from 2022 to 2026. The data from these years is therefore incomplete, especially before 2025. This is one more reason why I focus on day-to-day variation instead of comparing years. I include the most recent life change (spring 2026) as a control variable and repeat the main results without the affected chat.
 - **Photos:** my library contains very few photos from before 2025, so photo analysis starts in January 2025.
 - **Purchases:** only payments made with my own card appear in my bank statement. Buying something, including a coffee, shows that I was out, not that I talked to anyone.
 - **Message counts are a proxy:** a message count is not the same as time spent. One long prompt and many short ones count differently.
@@ -180,7 +180,22 @@ This repository is public, so it contains no raw personal data.
 
 ## 10. Reproducibility
 
-*(in progress: setup instructions and `requirements.txt` will be added together with the code.)*
+The raw exports are private, so the parsers can only be run on my computer. Everything after that can be reproduced from this repository, because the processed daily files and `data/life_events.csv` are public.
+
+```bash
+pip install -r requirements.txt
+
+# 1. Parse each raw export into a daily file (needs the private data/raw/ folder)
+python src/parse_ai.py
+python src/parse_whatsapp.py
+python src/parse_bank.py
+python src/parse_photos.py
+python src/parse_youtube.py
+python src/parse_cafe_app.py
+
+# 2. Merge everything into one table (works from the public files)
+python src/build_dataset.py
+```
 
 ```
 ├── README.md
