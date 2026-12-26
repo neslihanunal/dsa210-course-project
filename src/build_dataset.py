@@ -53,7 +53,7 @@ data["delivery_day"] = (data["bank_delivery_online"] > 0).astype(int)
 data["cafe_day"] = ((data["bank_cafe"] > 0) | (data["cafe_app_purchases"].fillna(0) > 0)).astype(int)
 
 # 5. Calendar features
-data["weekday"] = data.index.dayofweek          # 0 = Monday ... 6 = Sunday
+data["weekday"] = data.index.day_of_week         # 0 = Monday ... 6 = Sunday
 data["is_weekend"] = (data["weekday"] >= 5).astype(int)
 data["month"] = data.index.to_period("M").astype(str)
 
