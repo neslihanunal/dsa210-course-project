@@ -1,0 +1,25 @@
+start,end,event,type,source
+2022-02-01,2024-03-01,Personal period with partly deleted messages and photos,incomplete_data,my records
+2024-04-01,2026-04-30,Personal period with partly deleted messages and photos,incomplete_data,my records
+2024-09-23,2024-12-31,Fall 2024 classes,semester,official calendar
+2025-01-02,2025-01-12,Fall 2024 finals,finals,official calendar
+2025-02-05,2025-05-23,Spring 2025 classes,semester,official calendar
+2025-03-22,2025-03-22,Midterm (CS 204),midterm,course syllabus
+2025-03-31,2025-04-04,Spring 2025 spring break,break,official calendar
+2025-04-14,2025-04-14,Midterm (ECON 201),midterm,course syllabus
+2025-05-03,2025-05-03,Midterm (CS 204),midterm,course syllabus
+2025-05-24,2025-06-04,Spring 2025 finals,finals,official calendar
+2025-07-07,2025-08-22,Summer 2025 classes (summer school),semester,official calendar
+2025-08-23,2025-08-26,Summer 2025 finals,finals,official calendar
+2025-09-01,2026-12-31,Student club president,club_role,my records
+2025-09-29,2026-01-03,Fall 2025 classes,semester,official calendar
+2025-11-14,2025-11-14,Midterm (SPS 303),midterm,course syllabus
+2026-01-04,2026-01-14,Fall 2025 finals,finals,official calendar
+2026-02-16,2026-05-22,Spring 2026 classes,semester,official calendar
+2026-03-19,2026-03-22,Spring 2026 spring break,break,official calendar
+2026-04-01,2026-12-31,After a major personal life change,life_change,my records
+2026-04-05,2026-04-05,Midterm (CS 301),midterm,course syllabus
+2026-04-11,2026-04-11,Midterm (CS 307),midterm,course syllabus
+2026-06-01,2026-06-10,Spring 2026 finals,finals,official calendar
+2026-07-13,2026-09-11,Summer internship,internship,my records
+2026-09-28,2026-12-31,Fall 2026 classes,semester,official calendar
